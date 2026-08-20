@@ -128,7 +128,7 @@ The project includes a Streamlit application that allows users to enter student 
 
 
 
-\## Run Locally
+
 
 
 
